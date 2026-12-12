@@ -32,10 +32,12 @@ B.Tech Computer Science Engineering Student | Aspiring Frontend Developer
 ## Connect With Me
 - GitHub: [My GitHub Profile](https://github.com/)
 
+
 ## Website Preview
 
-## screenshot1
-![Portfolio Website](images/portfolio-preview.png)
+### Screenshot 1
+![Portfolio Screenshot 1](images/screenshot1.png)
 
-## screenshot2
-![Portfolio Website](images/portfolio-preview.png (2))
+### Screenshot 2
+![Portfolio Screenshot 2](images/screenshot2.png)
+
