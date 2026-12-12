@@ -1,0 +1,328 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.mainpage {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+
+    background-image: url("images/backgroundimage.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.card {
+    width: 100%;
+    max-width: 420px;
+    height: 740px;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 20px;
+    background: rgba(10, 20, 50, 0.55);
+    backdrop-filter: blur(10px);
+    color: white;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.about {
+    text-align: center;
+}
+
+.about>img:first-of-type {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid rgba(255, 255, 255, 0.7);
+}
+
+.about h1 {
+    font-size: 24px;
+    margin: 12px 0 4px;
+}
+
+.about p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.about h1 + p {
+    font-size: 17px;
+    font-weight: 600;
+    color: #d8b4fe;
+}
+
+.about h2 {
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-top: 24px;
+}
+
+.about .social-links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.about .social-links a {
+    display: inline-flex;
+}
+
+.about .social-links img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+.card>.panel {
+    display: none;
+}
+
+.card>.panel.active {
+    display: block;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.card nav {
+    display: flex;
+    justify-content: space-around;
+    margin: auto -30px -30px;
+    padding: 14px 10px;
+    border-radius: 0 0 19px 19px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.card nav button {
+    border: 0;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    font: inherit;
+    font-size: 14px;
+    padding: 9px 12px;
+    border-radius: 8px;
+}
+
+.card nav button.active,
+.card nav button:hover {
+    background: linear-gradient(135deg, #c026d3, #7041d6);
+    color: #fff;
+}
+
+.experience {
+    text-align: left;
+}
+
+.experience h2 {
+    text-align: center;
+    font-size: 18px;
+    letter-spacing: 1.5px;
+    margin: 4px 0 24px;
+}
+
+.experience p {
+    margin: 0 0 14px;
+    padding: 14px;
+    border-left: 3px solid #b94fff;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.experience p strong {
+    color: #e2a8ff;
+}
+
+.contact h2 {
+    text-align: center;
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin: 4px 0 18px;
+}
+
+.contact .icon {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.contact .icon img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}
+
+.contact .icon h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.contact .icon h3 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.contact .icon h3 a:hover {
+    text-decoration: underline;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.contact form br {
+    display: none;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font: inherit;
+    font-size: 15px;
+}
+
+.contact input::placeholder,
+.contact textarea::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.contact textarea {
+    min-height: 75px;
+    resize: vertical;
+}
+
+.contact form button {
+    padding: 10px;
+    border: 0;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #c026d3, #7041d6);
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+.about h1,
+.about h2,
+.experience h2,
+.contact h2 {
+    color: #f5d0fe;
+}
+
+.about p,
+.experience p,
+.contact .icon h3 {
+    color: #f3f0ff;
+}
+
+.about .social-links img,
+.contact .icon img {
+    filter: brightness(0) invert(1);
+}
+
+.about.panel.active,
+.experience.panel.active,
+.contact.panel.active {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about.panel.active {
+    align-items: center;
+}
+
+.about.panel.active > p {
+    width: 100%;
+}
+
+@media (max-width: 480px) {
+    .mainpage {
+        align-items: flex-start;
+        padding: 24px 12px;
+    }
+
+    .card {
+        padding: 24px 20px;
+    }
+
+    .card nav {
+        margin: auto -20px -24px;
+        gap: 4px;
+        padding: 12px 6px;
+    }
+
+    .card nav button {
+        font-size: 13px;
+        padding: 8px 9px;
+    }
+
+    .contact .icon h3 {
+        overflow-wrap: anywhere;
+    }
+
+    .contact input,
+    .contact textarea {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .contact form button {
+        width: 100%;
+        min-height: 44px;
+    }
+}
+
+@keyframes panelEnter {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card>.panel.active {
+    animation: panelEnter 0.25s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card>.panel.active {
+        animation: none;
+    }
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Id Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="mainpage">
+        <div class="card">
+            <div class="about panel active" id="about">
+                <img src="images/myimage.jpeg" alt="my profile image" width="34px" height="34px">
+                <h1>Mohammad Arsalan</h1>
+                <p>Frontend Developer</p>
+                <h2>ABOUT</h2>
+                <p>I am a passionate Frontend Developer skilled in HTML, CSS, and JavaScript. I enjoy creating
+                    responsive, user-friendly, and visually appealing websites with clean and modern designs.</p>
+                <div class="social-links">
+                    <a href="https://github.com/mohammadarsalan4142-ui" target="_blank" rel="noopener noreferrer"
+                        aria-label="GitHub profile">
+                        <img src="images/githublogo.png" alt="">
+                    </a>
+                    <a href="https://www.linkedin.com/in/mohammad-arsalan-a3667b33b/" target="_blank"
+                        rel="noopener noreferrer" aria-label="LinkedIn profile">
+                        <img src="images/linkedinlogo.png" alt="">
+                    </a>
+                </div>
+            </div>
+
+            <div class="experience panel" id="experience">
+                <h2>EXPERIENCE</h2>
+                <p><strong>Frontend Development</strong><br>
+                    Skills: HTML, CSS, JavaScript, and Python<br>
+                    I enjoy building creative, responsive, user-friendly websites while continuously learning new technologies.
+                </p>
+                <p><strong>Education</strong><br>
+                    B.Tech CSE<br>
+                    Invertis University, Bareilly<br>
+                    Currently pursuing
+                </p>
+            </div>
+
+            <div class="contact panel" id="contact">
+                <h2>CONTACT US</h2>
+                <div class="icon">
+                    <img src="images/profilelogo.png" alt="">
+                    <h3>Mohammad Arsalan</h3>
+                </div>
+                <div class="icon">
+                    <img src="images/emaillogo.png" alt="">
+                    <h3><a href="mailto:mohammadarsalan8sep@gmail.com">mohammadarsalan8sep@gmail.com</a></h3>
+                </div>
+                <div class="icon">
+                    <img src="images/phonelogo.png" alt="">
+                    <h3><a href="tel:+917534984142">+91 7534984142</a></h3>
+                </div>
+                <div class="icon">
+                    <img src="images/locationlogo.png" alt="">
+                    <h3>Bareilly,India</h3>
+                </div>
+                <h2>Send me message</h2>
+                <form action="https://formspree.io/f/meakando" method="POST">
+                    <label for="name"></label>
+                    <input type="text" id="name" name="name" placeholder="Your Name" required><br>
+                    <label for="email"></label>
+                    <input type="email" id="email" name="email" placeholder="Your Email" required><br>
+                    <label for="phone"></label>
+                    <input type="tel" id="phone" name="phone" placeholder="Your Phone Number"><br>
+                    <label for="message"></label>
+                    <textarea name="message" id="message" placeholder="How can we help you?" required></textarea><br>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+            <nav>
+                <button type="button" class="active" data-panel="about">ABOUT</button>
+                <button type="button" data-panel="experience">EXPERIENCE</button>
+                <button type="button" data-panel="contact">CONTACT</button>
+            </nav>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
